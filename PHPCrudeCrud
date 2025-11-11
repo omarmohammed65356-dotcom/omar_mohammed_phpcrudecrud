@@ -1,0 +1,9 @@
+This project contains the PHP Crude CRUD application used in the LAMP stack deployment lab.
+The files include:
+- addemployee.html / .php
+- deleteemployee.html / .php
+- findemployee.html / .php
+- index.html
+- testdbphp.php
+- credentials.php
+These files were tested successfully with the LAMP stack and database connection.
